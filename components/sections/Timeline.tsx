@@ -57,6 +57,9 @@ function MilestoneCard({ item, align }: { item: LifeMilestoneType; align: "left"
 /** Parse period string to get end date for sorting (e.g. "Apr 2023 - May 2025" → May 2025) */
 function getSortDate(period: string): number {
   const endPart = period.includes(" - ") ? period.split(" - ")[1]?.trim() ?? period : period;
+  if(endPart.toLowerCase() === "present"){
+    return Date.now();
+  }
   const date = new Date(endPart);
   return isNaN(date.getTime()) ? 0 : date.getTime();
 }

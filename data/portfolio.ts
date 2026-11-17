@@ -43,6 +43,18 @@ export const about = {
   export const projects: Project[] = [
     {
     id: "1",
+    title: "Highpoint Learning",
+    subtitle: "Web Development",
+    category: "web",
+    description: "Centralized student management platform to streamline enrollment, tuition tracking, and session scheduling for a local learning center",
+    longDescription:
+      "A full-stack centralized student management platform for a local education business to replace fragmented spreadsheets and manual recordkeeping. The application enables administrators to manage student enrollment, track prepaid tuition hours and payments, and coordinate session scheduling in one place. Designed as a secure, multi-user application with real-time visibility into student records, remaining hours, and payment activity, helping streamline administrative workflows and improve operational efficiency.",
+    techStack: ["Next.js (React + Node.js)", "TypeScript", "Tailwind CSS", "shadcn/ui", "REST API", "PostgreSQL", "Supabase", "Vercel", "Software Development Life Cycle (SDLC)"],
+    imageUrl: "/projects/highpoint-learning.svg",
+    githubUrl: "",
+    },
+    {
+    id: "2",
     title: "saraandraypark.com",
     subtitle: "Web Development",
     category: "web",
@@ -54,7 +66,7 @@ export const about = {
   githubUrl: "https://www.saraandraypark.com/",
   },
   {
-    id: "2",
+    id: "3",
     title: "Orchid",
     subtitle: "Web Development",
     category: "web",
@@ -66,7 +78,7 @@ export const about = {
     githubUrl: "https://github.com/rfe2210-FEC-Orchid/FrontEndCapstone",
   },
   {
-    id: "3",
+    id: "4",
     title: "Fuzzy Friends",
     subtitle: "Web Development",
     category: "web",
@@ -78,7 +90,7 @@ export const about = {
     githubUrl: "https://github.com/Emerald-Lake/fuzzy-friends",
   },
   {
-    id: "4",
+    id: "5",
     title: "Merge",
     subtitle: "Mobile Development",
     category: "mobile",
@@ -90,7 +102,7 @@ export const about = {
     githubUrl: "https://github.com/sarakimpark/Merge",
   },
   {
-  id: "5",
+  id: "6",
   title: "Twiddler",
   subtitle: "Web Development",
   category: "web",
@@ -109,7 +121,7 @@ export const experience: Experience[] = [
     role: "Software Engineer",
     period: "Apr 2023 - May 2025",
     location: "Remote",
-    description: "Joined as a Software Engineer I and was promoted to Software Engineer II on the Commerce Web team",
+    description: "Joined as a Software Engineer I and was promoted to Software Engineer II on the Commerce Web team. Following a company-wide layoff, I took time to focus on wedding planning after our venue was affected by the Pacific Palisades wildfire",
   },
   {
     id: "2",
@@ -126,6 +138,14 @@ export const experience: Experience[] = [
     period: "Sep 2018 - Sep 2019",
     location: "Plano, TX",
     description: "Taught SAT mathematics and developed curriculum and instructional materials during my pre-med gap year",
+  },
+  {
+    id: "4",
+    company: "Highpoint Learning",
+    role: "Freelance Software Engineer",
+    period: "Aug 2026 - Present",
+    location: "Los Angeles, CA",
+    description: "Developing a centralized student management platform to address the business's operational needs, with features for managing enrollment, scheduling sessions, tracking prepaid hours, and monitoring tuition payments",
   },
 ];
 
@@ -170,13 +190,6 @@ export const lifeMilestones: LifeMilestone[] = [
   },
   {
     id: "3",
-    milestone: "New Chapter",
-    period: "May 2025",
-    location: "Los Angeles, CA",
-    description: "Following a company-wide layoff at Chegg, I took time to focus on wedding planning after our venue was affected by the Pacific Palisades wildfire",
-  },
-  {
-    id: "4",
     milestone: "Engagement & Move to LA",
     period: "Aug 2023",
     location: "Los Angeles, CA",
