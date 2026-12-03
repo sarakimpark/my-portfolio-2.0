@@ -5,7 +5,7 @@ import { Typewriter } from "@/components/sections/Typewriter";
 const linkedIn = socialLinks.find((link) => link.icon === "linkedin");
 
 const buttonBase =
-  "flex h-[54px] items-center justify-center rounded-full text-xs font-bold uppercase tracking-[0.3em] transition hover:opacity-85 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--foreground)]";
+  "flex h-12 items-center justify-center rounded-full text-[11px] font-bold uppercase tracking-[0.3em] transition hover:opacity-85 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--foreground)]";
 
 export function Hero() {
   return (
@@ -21,7 +21,7 @@ export function Hero() {
           <HeroProfileImage />
 
           <div className="flex min-w-0 flex-[1_1_340px] flex-col gap-5">
-            <h1 className="hero-track-in m-0 font-display text-[clamp(40px,5vw,64px)] font-light lowercase leading-[1.1] tracking-[0.18em]">
+            <h1 className="hero-track-in m-0 font-display text-[clamp(32px,4vw,52px)] font-light lowercase leading-[1.1] tracking-[0.18em]">
               {siteConfig.name}
             </h1>
 
@@ -33,10 +33,10 @@ export function Hero() {
             >
               {siteConfig.heroFacts.map((fact) => (
                 <div key={fact.label} className="flex flex-col gap-1.5">
-                  <dt className="text-[10px] font-semibold uppercase tracking-[0.3em] text-[var(--muted-foreground)]">
+                  <dt className="text-[9px] font-semibold uppercase tracking-[0.3em] text-[var(--muted-foreground)]">
                     {fact.label}
                   </dt>
-                  <dd className="m-0 inline-flex items-center gap-2.5 font-display text-[22px]">
+                  <dd className="m-0 inline-flex items-center gap-2.5 font-display text-lg">
                     {"indicator" in fact && fact.indicator && (
                       <span aria-hidden className="h-[7px] w-[7px] rounded-full bg-[var(--accent)]" />
                     )}
@@ -50,17 +50,17 @@ export function Hero() {
               className="hero-fade-up flex flex-col gap-3"
               style={{ animationDelay: "0.65s" }}
             >
-              <p className="m-0 text-sm font-semibold tracking-[0.05em] text-[var(--muted-foreground)]">
+              <p className="m-0 text-[13px] font-semibold tracking-[0.05em] text-[var(--muted-foreground)]">
                 {siteConfig.heroBio}
               </p>
               <a
                 href={`mailto:${siteConfig.email}`}
-                className="inline-flex items-center gap-2.5 self-start text-sm font-semibold tracking-[0.05em] transition hover:opacity-60"
+                className="inline-flex items-center gap-2.5 self-start text-[13px] font-semibold tracking-[0.05em] transition hover:opacity-60"
               >
                 <svg
                   aria-hidden
-                  width="18"
-                  height="18"
+                  width="16"
+                  height="16"
                   viewBox="0 0 24 24"
                   fill="none"
                   stroke="currentColor"

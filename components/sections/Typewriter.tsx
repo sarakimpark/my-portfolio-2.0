@@ -54,7 +54,7 @@ export function Typewriter() {
 
   return (
     <p
-      className="hero-fade-up m-0 flex min-h-[1.5em] items-center text-xs font-semibold uppercase tracking-[0.45em] text-[var(--foreground)]"
+      className="hero-fade-up m-0 flex min-h-[1.5em] items-center text-[11px] font-semibold uppercase tracking-[0.4em] text-[var(--foreground)]"
       style={{ animationDelay: "0.45s" }}
     >
       {/* Screen readers hear the full list once, not every keystroke */}

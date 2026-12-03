@@ -39,7 +39,7 @@ export function HeroProfileImage() {
 
       {/* Instagram-style note bubble with "thinking" dots */}
       <div
-        className="hero-pop absolute -left-2.5 -top-5 whitespace-nowrap rounded-[20px] px-[18px] py-[11px] text-xs text-[var(--muted-foreground)]"
+        className="hero-pop absolute -left-2.5 -top-5 whitespace-nowrap rounded-[18px] px-4 py-2.5 text-[11px] text-[var(--muted-foreground)]"
         style={{ background: "var(--note)", boxShadow: "var(--note-shadow)" }}
       >
         {prefix} <span className="text-[var(--accent)]">{highlight}</span>
