@@ -273,7 +273,7 @@ export const storyTimeline: StoryEntry[] = [
     category: "Work",
     period: "Apr 2023 — May 2025",
     title: "Software Engineer II",
-    context: "Chegg",
+    context: "Chegg · Commerce Web",
     story:
       "Joined the Commerce Web team and earned a promotion to Software Engineer II, building the checkout and payment experiences students use to subscribe, until a 2025 company-wide restructuring eliminated my entire team.",
   },
