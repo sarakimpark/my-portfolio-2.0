@@ -275,7 +275,7 @@ export function Projects() {
 
   return (
     <section className="py-24 px-6">
-      <AnimatedSection className="mx-auto max-w-3xl">
+      <AnimatedSection className="mx-auto max-w-5xl">
         <h2 className="font-display text-2xl font-semibold tracking-tight text-[var(--foreground)] sm:text-3xl">
           Projects
         </h2>
