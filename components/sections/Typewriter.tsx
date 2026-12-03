@@ -1,19 +1,30 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import { siteConfig } from "@/data/portfolio";
 
-const PHRASES = ["Software Engineer", "Content Creator", "Creative Problem Solver"];
+const PHRASES = siteConfig.heroPhrases;
+const START_DELAY_MS = 700;
 const TYPE_MS = 80;
 const DELETE_MS = 50;
 const PAUSE_AFTER_TYPE_MS = 1800;
 const PAUSE_AFTER_DELETE_MS = 400;
 
 export function Typewriter() {
+  const [started, setStarted] = useState(false);
   const [phraseIndex, setPhraseIndex] = useState(0);
   const [displayText, setDisplayText] = useState("");
   const [isDeleting, setIsDeleting] = useState(false);
 
   useEffect(() => {
+    // With reduced motion, CSS shows the first phrase statically instead.
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const timeout = setTimeout(() => setStarted(true), START_DELAY_MS);
+    return () => clearTimeout(timeout);
+  }, []);
+
+  useEffect(() => {
+    if (!started) return;
     const phrase = PHRASES[phraseIndex];
 
     if (!isDeleting) {
@@ -23,9 +34,7 @@ export function Typewriter() {
         }, TYPE_MS);
         return () => clearTimeout(timeout);
       }
-      const timeout = setTimeout(() => {
-        setIsDeleting(true);
-      }, PAUSE_AFTER_TYPE_MS);
+      const timeout = setTimeout(() => setIsDeleting(true), PAUSE_AFTER_TYPE_MS);
       return () => clearTimeout(timeout);
     }
 
@@ -41,12 +50,21 @@ export function Typewriter() {
       setPhraseIndex((i) => (i + 1) % PHRASES.length);
     }, PAUSE_AFTER_DELETE_MS);
     return () => clearTimeout(timeout);
-  }, [phraseIndex, displayText, isDeleting]);
+  }, [started, phraseIndex, displayText, isDeleting]);
 
   return (
-    <p className="hero-fade-in hero-fade-in-delay-3 mt-4 min-h-[1.75rem] text-lg text-[var(--muted-foreground)] sm:text-xl">
-      {displayText}
-      <span className="animate-cursor-blink inline-block h-5 w-0.5 shrink-0 align-middle bg-[var(--muted-foreground)]" aria-hidden />
+    <p
+      className="hero-fade-up m-0 flex min-h-[1.5em] items-center text-xs font-semibold uppercase tracking-[0.45em] text-[var(--foreground)]"
+      style={{ animationDelay: "0.45s" }}
+    >
+      {/* Screen readers hear the full list once, not every keystroke */}
+      <span className="sr-only">{PHRASES.join(", ")}</span>
+      <span aria-hidden className="motion-reduce:hidden">{displayText}</span>
+      <span aria-hidden className="hidden motion-reduce:inline">{PHRASES[0]}</span>
+      <span
+        aria-hidden
+        className="animate-cursor-blink ml-1 inline-block h-[1.3em] w-px bg-[var(--accent)]"
+      />
     </p>
   );
 }

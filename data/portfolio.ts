@@ -8,6 +8,15 @@ export const siteConfig = {
   email: "sara.kimpark1@gmail.com",
   profileImage: "/profile.jpg",
   designCredit: "Sara Kim Park",
+  /** Homepage hero */
+  heroNote: { prefix: "currently: building", highlight: "Highpoint Learning" },
+  heroPhrases: ["Software Engineer", "Content Creator", "Creative Problem Solver"],
+  heroFacts: [
+    { label: "Focus", value: "Full Stack" },
+    { label: "Status", value: "Open to Work", indicator: true },
+    { label: "Based in", value: "Los Angeles" },
+  ],
+  heroBio: "Ex-Chegg · UT Austin",
 };
 
 export const about = {

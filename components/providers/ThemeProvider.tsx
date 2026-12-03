@@ -10,14 +10,15 @@ const ThemeContext = createContext<{
   toggleTheme: () => void;
 } | null>(null);
 
+// Dark is the default; light is used only when the visitor has chosen it.
 export function ThemeProvider({ children }: { children: React.ReactNode }) {
-  const [theme, setThemeState] = useState<Theme>("light");
+  const [theme, setThemeState] = useState<Theme>("dark");
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
     setMounted(true);
-    const stored = localStorage.getItem("theme") as Theme | null;
-    const initial = stored ?? "light";
+    const stored = localStorage.getItem("theme");
+    const initial: Theme = stored === "light" ? "light" : "dark";
     setThemeState(initial);
     document.documentElement.classList.toggle("dark", initial === "dark");
   }, []);

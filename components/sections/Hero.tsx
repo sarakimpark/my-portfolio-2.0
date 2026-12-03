@@ -1,49 +1,112 @@
-import Link from "next/link";
-import { siteConfig } from "@/data/portfolio";
-import { HeroBackground } from "@/components/sections/HeroBackground";
+import { siteConfig, socialLinks } from "@/data/portfolio";
 import { HeroProfileImage } from "@/components/sections/HeroProfileImage";
 import { Typewriter } from "@/components/sections/Typewriter";
+
+const linkedIn = socialLinks.find((link) => link.icon === "linkedin");
+
+const buttonBase =
+  "flex h-[54px] items-center justify-center rounded-full text-xs font-bold uppercase tracking-[0.3em] transition hover:opacity-85 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--foreground)]";
 
 export function Hero() {
   return (
     <section
       id="hero"
-      className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden bg-white px-6 dark:bg-[var(--background)]"
+      className="relative flex min-h-screen items-center justify-center overflow-hidden px-6 pb-24 pt-32"
     >
-      <HeroBackground />
-      <div className="relative z-10 max-w-3xl text-center">
-        <HeroProfileImage />
-        <h1 className="font-display hero-fade-in hero-fade-in-delay-1 mt-6 text-4xl font-semibold tracking-tight sm:text-5xl md:text-6xl lg:text-7xl text-[var(--foreground)]">
-          {siteConfig.name}
-        </h1>
-        <Typewriter />
-        <p className="hero-fade-in hero-fade-in-delay-3 mt-2 text-[var(--muted-foreground)] sm:text-lg">
-          {siteConfig.shortDescription}
-        </p>
-        <div className="hero-fade-in hero-fade-in-delay-4 mt-12 flex flex-wrap items-center justify-center gap-4">
+      <div aria-hidden className="hero-sheen hero-sheen-top" />
+      <div aria-hidden className="hero-sheen hero-sheen-bottom" />
+
+      <div className="relative flex w-full max-w-[900px] flex-col gap-12">
+        <div className="flex flex-wrap items-center justify-center gap-x-16 gap-y-10">
+          <HeroProfileImage />
+
+          <div className="flex min-w-0 flex-[1_1_340px] flex-col gap-5">
+            <h1 className="hero-track-in m-0 font-display text-[clamp(40px,5vw,64px)] font-light lowercase leading-[1.1] tracking-[0.18em]">
+              {siteConfig.name}
+            </h1>
+
+            <Typewriter />
+
+            <dl
+              className="hero-fade-up mt-1.5 flex flex-wrap gap-x-10 gap-y-4"
+              style={{ animationDelay: "0.55s" }}
+            >
+              {siteConfig.heroFacts.map((fact) => (
+                <div key={fact.label} className="flex flex-col gap-1.5">
+                  <dt className="text-[10px] font-semibold uppercase tracking-[0.3em] text-[var(--muted-foreground)]">
+                    {fact.label}
+                  </dt>
+                  <dd className="m-0 inline-flex items-center gap-2.5 font-display text-[22px]">
+                    {"indicator" in fact && fact.indicator && (
+                      <span aria-hidden className="h-[7px] w-[7px] rounded-full bg-[var(--accent)]" />
+                    )}
+                    {fact.value}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+
+            <div
+              className="hero-fade-up flex flex-col gap-3"
+              style={{ animationDelay: "0.65s" }}
+            >
+              <p className="m-0 text-sm font-semibold tracking-[0.05em] text-[var(--muted-foreground)]">
+                {siteConfig.heroBio}
+              </p>
+              <a
+                href={`mailto:${siteConfig.email}`}
+                className="inline-flex items-center gap-2.5 self-start text-sm font-semibold tracking-[0.05em] transition hover:opacity-60"
+              >
+                <svg
+                  aria-hidden
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.5"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
+                  <path d="M3 7l9 6 9-6" />
+                </svg>
+                <span className="underline decoration-[var(--border)] underline-offset-4">
+                  {siteConfig.email}
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div className="relative h-px">
+          <div className="hero-line-grow absolute inset-0 bg-[var(--foreground)] opacity-55" />
+        </div>
+
+        <div
+          className="hero-fade-up grid grid-cols-1 gap-3.5 sm:grid-cols-2"
+          style={{ animationDelay: "0.7s" }}
+        >
           <a
             href={siteConfig.resumeUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex h-11 items-center justify-center rounded-full border border-[var(--foreground)] bg-[var(--foreground)] px-6 text-sm font-medium text-[var(--background)] transition hover:opacity-90"
+            className={`${buttonBase} bg-[var(--foreground)] text-[var(--background)]`}
           >
             Download Resume
           </a>
-          <Link
-            href="/contact"
-            className="inline-flex h-11 items-center justify-center rounded-full border border-[var(--border)] px-6 text-sm font-medium text-[var(--foreground)] transition hover:border-[var(--foreground)]"
-          >
-            Contact
-          </Link>
+          {linkedIn && (
+            <a
+              href={linkedIn.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={`${buttonBase} border border-[var(--foreground)]`}
+            >
+              LinkedIn ↗
+            </a>
+          )}
         </div>
       </div>
-      <Link
-        href="/about"
-        className="hero-fade-in hero-fade-in-delay-5 absolute bottom-10 left-1/2 z-10 -translate-x-1/2 text-xs uppercase tracking-widest text-[var(--muted-foreground)] transition hover:text-[var(--foreground)]"
-        aria-label="Go to about"
-      >
-        About
-      </Link>
     </section>
   );
 }

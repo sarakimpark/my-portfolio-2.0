@@ -1,4 +1,7 @@
+"use client";
+
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { socialLinks, siteConfig } from "@/data/portfolio";
 
 function GitHubIcon({ className }: { className?: string }) {
@@ -22,6 +25,10 @@ function LinkedInIcon({ className }: { className?: string }) {
 }
 
 export function Footer() {
+  const pathname = usePathname();
+  // The homepage ends with its own buttons; no footer there.
+  if (pathname === "/") return null;
+
   return (
     <footer className="border-t border-[var(--border)] py-12 px-6">
       <div className="mx-auto flex max-w-3xl flex-col items-center justify-between gap-6 sm:flex-row">
