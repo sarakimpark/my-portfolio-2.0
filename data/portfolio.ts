@@ -281,9 +281,9 @@ export const storyTimeline: StoryEntry[] = [
     id: "move-to-la",
     category: "Life",
     period: "Aug 2023",
-    title: "Engagement & Move to LA",
+    title: "Moved to Los Angeles",
     context: "Los Angeles, CA",
-    story: "Got engaged and moved to Los Angeles to start a new chapter.",
+    story: "Moved from Texas to Los Angeles to start a new chapter, while working remotely at Chegg.",
   },
   {
     id: "wedding-content",
