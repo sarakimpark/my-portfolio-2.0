@@ -1,18 +1,18 @@
 @import "tailwindcss";
 
-/* Light mode: silver-gray background, espresso-brown text */
+/* Light mode: soft "bone" off-white, espresso-brown text */
 :root {
-  --background: #e2e3e6;
-  --surface: linear-gradient(135deg, #eceef0 0%, #dcdde1 50%, #e5e6e9 100%);
+  --background: #f7f5f1;
+  --surface: linear-gradient(180deg, #faf8f5 0%, #f3f0eb 100%);
   --foreground: #2b2321;
-  --muted: #eeeff1;
-  --muted-foreground: #5e534d;
-  --border: #c4c5ca;
+  --muted: #efebe5;
+  --muted-foreground: #6b605a;
+  --border: #e0dad2;
   --accent: #2b2321;
-  --ring: rgba(43, 35, 33, 0.45);
-  --note: #f9f9fa;
-  --note-shadow: 0 6px 18px rgba(43, 35, 33, 0.12);
-  --sheen-opacity: 1;
+  --ring: rgba(43, 35, 33, 0.35);
+  --note: #ffffff;
+  --note-shadow: 0 6px 20px rgba(43, 35, 33, 0.08);
+  --sheen-opacity: 0;
 }
 
 /* Dark mode (default): warm charcoal, cream text */
