@@ -308,7 +308,7 @@ export const storyTimeline: StoryEntry[] = [
     title: "Freelance Software Engineer",
     context: "Highpoint Learning",
     story:
-      "Bringing teaching and engineering together: building a full-stack platform end-to-end for a local learning center, from enrollment and scheduling to tuition tracking.",
+      "Bringing teaching and engineering together: building a full-stack platform end-to-end for a local tutoring business, from enrollment and scheduling to tuition tracking.",
     current: true,
   },
 ];
