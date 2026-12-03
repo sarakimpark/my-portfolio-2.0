@@ -275,7 +275,7 @@ export const storyTimeline: StoryEntry[] = [
     title: "Software Engineer II",
     context: "Chegg · Commerce Web",
     story:
-      "Joined the Commerce Web team and earned a promotion to Software Engineer II, building the checkout and payment experiences students use to subscribe.",
+      "Joined the Commerce Web team and earned a promotion to Software Engineer II, building the checkout and payment experiences students use to subscribe, until a 2025 company-wide restructuring eliminated my entire team.",
   },
   {
     id: "move-to-la",
