@@ -237,7 +237,7 @@ export const storyTimeline: StoryEntry[] = [
     category: "Education & Work",
     period: "2018 — 2019",
     title: "Post-Bacc Studies & SAT Instructor",
-    context: "Elite Prep · Plano, TX",
+    context: "Elite Prep",
     story:
       "Took post-bacc science courses while teaching SAT math and building curriculum, and loved designing a plan that turns a goal into a result.",
   },
@@ -282,8 +282,8 @@ export const storyTimeline: StoryEntry[] = [
     category: "Life",
     period: "Aug 2023",
     title: "Moved to Los Angeles",
-    context: "Los Angeles, CA",
-    story: "Moved from Texas to Los Angeles to start a new chapter, while working remotely at Chegg.",
+    context: "Texas → Los Angeles",
+    story: "Started a new chapter on the West Coast, while working remotely at Chegg.",
   },
   {
     id: "wedding-content",
@@ -306,7 +306,7 @@ export const storyTimeline: StoryEntry[] = [
     category: "Work",
     period: "Aug 2026 — Present",
     title: "Freelance Software Engineer",
-    context: "Highpoint Learning · Los Angeles",
+    context: "Highpoint Learning",
     story:
       "Back to education, now as an engineer: building a full-stack platform for enrollment, scheduling and tuition tracking.",
     current: true,
