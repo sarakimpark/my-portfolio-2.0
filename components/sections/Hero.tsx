@@ -21,7 +21,7 @@ export function Hero() {
           <HeroProfileImage />
 
           <div className="flex min-w-0 flex-[0_1_auto] flex-col gap-5">
-            <h1 className="hero-track-in m-0 font-display text-[clamp(32px,4vw,52px)] font-light lowercase leading-[1.1] tracking-[0.18em]">
+            <h1 className="hero-track-in m-0 font-display text-[clamp(32px,4vw,52px)] font-normal lowercase leading-[1.1] tracking-[0.18em]">
               {siteConfig.name}
             </h1>
 
