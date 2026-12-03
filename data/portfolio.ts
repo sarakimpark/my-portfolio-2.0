@@ -266,7 +266,7 @@ export const storyTimeline: StoryEntry[] = [
     title: "Chose code over medicine",
     context: "A turning point",
     story:
-      "Two doors opened at once: an engineering offer from Chegg and an acceptance to medical school. I chose engineering, and haven’t looked back.",
+      "Two doors opened at once: an engineering offer from Chegg and an acceptance to medical school. I chose engineering and haven’t looked back.",
   },
   {
     id: "chegg",
