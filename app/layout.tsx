@@ -27,7 +27,7 @@ export const metadata: Metadata = {
 
 // Dark is the default theme: only an explicit saved "light" turns it off.
 // Runs before paint so there is no flash of the wrong theme.
-const themeScript = `(function(){try{var s=localStorage.getItem('theme');document.documentElement.classList.toggle('dark',s!=='light');}catch(e){document.documentElement.classList.add('dark');}})();`;
+const themeScript = `(function(){try{var s=localStorage.getItem('theme-preference');document.documentElement.classList.toggle('dark',s!=='light');}catch(e){document.documentElement.classList.add('dark');}})();`;
 
 export default function RootLayout({
   children,

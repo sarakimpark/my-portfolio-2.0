@@ -17,7 +17,7 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     setMounted(true);
-    const stored = localStorage.getItem("theme");
+    const stored = localStorage.getItem("theme-preference");
     const initial: Theme = stored === "light" ? "light" : "dark";
     setThemeState(initial);
     document.documentElement.classList.toggle("dark", initial === "dark");
@@ -26,7 +26,7 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     if (!mounted) return;
     document.documentElement.classList.toggle("dark", theme === "dark");
-    localStorage.setItem("theme", theme);
+    localStorage.setItem("theme-preference", theme);
   }, [theme, mounted]);
 
   const setTheme = (t: Theme) => setThemeState(t);
