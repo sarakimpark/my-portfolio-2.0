@@ -12,7 +12,7 @@
   --ring: rgba(43, 35, 33, 0.35);
   --note: #ffffff;
   --note-shadow: 0 6px 20px rgba(43, 35, 33, 0.08);
-  --sheen-opacity: 0;
+  --sheen-opacity: 0.6;
 }
 
 /* Dark mode (default): warm charcoal, cream text */
