@@ -4,6 +4,7 @@ import "./globals.css";
 import { ThemeProvider } from "@/components/providers/ThemeProvider";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/sections/Footer";
+import { siteConfig } from "@/data/portfolio";
 
 // No `weight` option: both are variable fonts, and omitting it avoids a
 // Turbopack bug with Google Fonts URLs that carry extra query params.
@@ -21,8 +22,7 @@ const notoSerifDisplay = Noto_Serif_Display({
 
 export const metadata: Metadata = {
   title: "Sara Park | Full Stack Software Engineer",
-  description:
-    "Sara Park — Full stack software engineer building web experiences. I create, solve, and make an impact.",
+  description: `${siteConfig.name} — ${siteConfig.shortDescription}`,
 };
 
 // Dark is the default theme: only an explicit saved "light" turns it off.

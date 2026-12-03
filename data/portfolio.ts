@@ -3,7 +3,9 @@ import type { Project, Experience, Education, LifeMilestone, SocialLink, StoryEn
 export const siteConfig = {
   name: "Sara Park",
   title: "Software Engineer",
-  shortDescription: "Turning creativity into reality",
+  /** Used for search results and link previews */
+  shortDescription:
+    "Full stack software engineer in Los Angeles, building intuitive, user-centered web experiences that make a real impact on people's everyday lives.",
   resumeUrl: "/resume.pdf",
   email: "sara.kimpark1@gmail.com",
   profileImage: "/profile.jpg",
