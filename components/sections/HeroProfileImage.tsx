@@ -6,7 +6,7 @@ import { siteConfig } from "@/data/portfolio";
 
 export function HeroProfileImage() {
   const [imgError, setImgError] = useState(false);
-  const { prefix, highlight } = siteConfig.heroNote;
+  const { prefix, highlight, emoji } = siteConfig.heroNote;
 
   return (
     <div className="relative flex-none">
@@ -42,7 +42,7 @@ export function HeroProfileImage() {
         className="hero-pop absolute -left-2.5 -top-5 whitespace-nowrap rounded-[18px] px-4 py-2.5 text-[11px] text-[var(--muted-foreground)]"
         style={{ background: "var(--note)", boxShadow: "var(--note-shadow)" }}
       >
-        {prefix} <span className="text-[var(--accent)]">{highlight}</span>
+        {prefix} <span className="text-[var(--accent)]">{highlight}</span> {emoji}
         <span
           aria-hidden
           className="absolute -bottom-[9px] left-[34px] h-3 w-3 rounded-full"

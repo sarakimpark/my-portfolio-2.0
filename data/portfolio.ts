@@ -11,7 +11,7 @@ export const siteConfig = {
   profileImage: "/profile.jpg",
   designCredit: "Sara Kim Park",
   /** Homepage hero */
-  heroNote: { prefix: "currently: building", highlight: "Highpoint Learning" },
+  heroNote: { prefix: "currently: building", highlight: "Highpoint Learning", emoji: "👩🏻‍💻" },
   heroPhrases: ["Software Engineer", "Content Creator", "Creative Problem Solver"],
   heroFacts: [
     { label: "Focus", value: "Full Stack" },
