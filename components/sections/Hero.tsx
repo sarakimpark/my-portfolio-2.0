@@ -20,7 +20,7 @@ export function Hero() {
         <div className="flex flex-wrap items-center justify-center gap-x-16 gap-y-10">
           <HeroProfileImage />
 
-          <div className="flex min-w-0 flex-[1_1_340px] flex-col gap-5">
+          <div className="flex min-w-0 flex-[0_1_auto] flex-col gap-5">
             <h1 className="hero-track-in m-0 font-display text-[clamp(32px,4vw,52px)] font-light lowercase leading-[1.1] tracking-[0.18em]">
               {siteConfig.name}
             </h1>
