@@ -23,9 +23,9 @@ export const about = {
   location: "Los Angeles, CA",
   email: "sara.kimpark1@gmail.com",
   bioParagraph1:
-    "Hi! I'm Sara — a software engineer passionate about learning and bringing ideas to life. I began my journey in pre-med and even got into medical school, but during my gap year teaching high school math, I discovered programming. What started as a way to make virtual learning more engaging quickly became a passion I couldn't stop exploring. Coding combines the creative freedom and problem-solving challenges I've always loved, while giving me the opportunity to build solutions that make a meaningful impact in education, healthcare, and beyond.",
+    "Hi! I'm Sara, a full stack software engineer who loves designing the path from where things start to something new, finding the best way there, and helping people along the way. It started on the pre-med track in organic chemistry, where I fell for the pathways that turn simple reactants into a product. Teaching high school math carried it forward: there are many ways to solve a problem, and I loved helping students find the best one. When my classroom moved online during the pandemic, I started building digital lessons and tools, and realized code brought everything I loved together. When an engineering offer and a medical school acceptance arrived at the same time, I chose engineering.",
   bioParagraph2:
-    "Today, I focus on building user-centered applications that solve real-world problems and create intuitive, engaging experiences. I thrive on learning new skills, exploring innovative solutions, and tackling complex challenges that push me to grow as a developer. When I'm not coding, you can find me cooking, golfing, traveling, or exploring Los Angeles as a recent transplant.",
+    "Today, I build user-centered applications that turn real-world problems into intuitive, engaging experiences, from checkout and payments at Chegg to a student management platform for a local learning center. When I'm not coding, you can find me creating bridal and fashion content, cooking, golfing, traveling, or exploring Los Angeles as a recent transplant.",
   skills: [
     "Javascript",
     "React",
