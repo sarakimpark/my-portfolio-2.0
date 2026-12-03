@@ -257,7 +257,7 @@ export const storyTimeline: StoryEntry[] = [
     title: "Advanced Software Engineering",
     context: "Hack Reactor",
     story:
-      "Code turned out to be everything I loved in one place: many paths from input to output, and the challenge of finding the optimal one. That realization led me to Hack Reactor’s immersive full-stack program, where I earned a full scholarship.",
+      "Code turned out to be everything I loved in one place: many paths from input to output, and the challenge of finding the optimal one. That led me to Hack Reactor, where I earned a full scholarship.",
   },
   {
     id: "the-choice",
