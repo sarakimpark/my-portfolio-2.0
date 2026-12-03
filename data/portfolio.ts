@@ -1,4 +1,4 @@
-import type { Project, Experience, Education, LifeMilestone, SocialLink } from "@/types";
+import type { Project, Experience, Education, LifeMilestone, SocialLink, StoryEntry } from "@/types";
 
 export const siteConfig = {
   name: "Sara Park",
@@ -215,4 +215,98 @@ export const contactInfo = {
 export const socialLinks: SocialLink[] = [
   { name: "Github", href: "https://github.com/sarakimpark", icon: "github" },
   { name: "LinkedIn", href: "https://linkedin.com/in/sarakimpark", icon: "linkedin" },
+];
+
+/** Experiences page: story-style timeline, oldest first */
+export const storyIntro = "From reactants to products, problems to solutions, input to output.";
+
+export const storyTimeline: StoryEntry[] = [
+  {
+    id: "ut-austin",
+    category: "Education",
+    period: "2015 — 2018",
+    title: "BSA in Biochemistry",
+    context: "The University of Texas at Austin",
+    story:
+      "What I loved most, especially in organic chemistry, were the pathways: many routes from the same starting reactants to a product, and the puzzle of finding the best one.",
+  },
+  {
+    id: "post-bacc",
+    category: "Education & Work",
+    period: "2018 — 2019",
+    title: "Post-Bacc Studies & SAT Instructor",
+    context: "Elite Prep · Plano, TX",
+    story:
+      "Took post-bacc science courses while teaching SAT math and building curriculum, and loved designing a plan that turns a goal into a result.",
+  },
+  {
+    id: "teacher",
+    category: "Work",
+    period: "2019 — 2022",
+    title: "High School Math Teacher",
+    context: "Carrollton-Farmers Branch ISD",
+    story:
+      "Brought that love of problem-solving to the classroom: in math there are many ways to an answer, and I taught students to find the best one. When school moved online during the pandemic, I started building digital lessons and tools, and realized I loved building as much as teaching.",
+  },
+  {
+    id: "hack-reactor",
+    category: "Education",
+    period: "Oct 2022 — Jan 2023",
+    title: "Advanced Software Engineering",
+    context: "Hack Reactor",
+    story:
+      "Code turned out to be everything I loved in one place: many paths from input to output, and the challenge of finding the best one. I earned a full scholarship to Hack Reactor’s immersive full-stack program.",
+  },
+  {
+    id: "the-choice",
+    category: "Milestone",
+    period: "Spring 2023",
+    title: "Chose code over medicine",
+    context: "A turning point",
+    story:
+      "Two doors opened at once: an engineering offer from Chegg and an acceptance to medical school. I chose engineering, and haven’t looked back.",
+  },
+  {
+    id: "chegg",
+    category: "Work",
+    period: "Apr 2023 — May 2025",
+    title: "Software Engineer II",
+    context: "Chegg · Commerce Web",
+    story:
+      "Joined the Commerce Web team and earned a promotion to Software Engineer II, building the checkout and payment experiences students use to subscribe.",
+  },
+  {
+    id: "move-to-la",
+    category: "Life",
+    period: "Aug 2023",
+    title: "Engagement & Move to LA",
+    context: "Los Angeles, CA",
+    story: "Got engaged and moved to Los Angeles to start a new chapter.",
+  },
+  {
+    id: "wedding-content",
+    category: "Life",
+    period: "Aug 2025",
+    title: "Wedding Content Creation",
+    context: "Cleveland, OH",
+    story: "Started making short-form wedding recap videos as a creative side project.",
+  },
+  {
+    id: "wedding",
+    category: "Life",
+    period: "Oct — Nov 2025",
+    title: "Wedding & Honeymoon",
+    context: "New Zealand · Tahiti · Bora Bora",
+    story: "Got married in Los Angeles, then honeymooned across the South Pacific.",
+  },
+  {
+    id: "highpoint",
+    category: "Work",
+    period: "Aug 2026 — Present",
+    title: "Freelance Software Engineer",
+    context: "Highpoint Learning · Los Angeles",
+    story:
+      "Back to education, now as an engineer: building a full-stack platform for enrollment, scheduling and tuition tracking.",
+    current: true,
+  },
 ];

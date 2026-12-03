@@ -46,3 +46,17 @@ export interface SocialLink {
   href: string;
   icon: "github" | "linkedin";
 }
+
+export type StoryCategory = "Education" | "Work" | "Education & Work" | "Milestone" | "Life";
+
+/** One entry in the story-style Experiences timeline (oldest first) */
+export interface StoryEntry {
+  id: string;
+  category: StoryCategory;
+  period: string;
+  title: string;
+  /** Organization, place, or short context line */
+  context: string;
+  story: string;
+  current?: boolean;
+}
