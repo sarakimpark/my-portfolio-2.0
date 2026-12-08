@@ -17,12 +17,11 @@ export function About() {
         </AnimatedItem>
         <AnimatedItem>
           <div className="mt-12 space-y-6">
-            <p className="text-[var(--foreground)] leading-relaxed">
-              {about.bioParagraph1}
-            </p>
-            <p className="text-[var(--foreground)] leading-relaxed">
-              {about.bioParagraph2}
-            </p>
+            {about.bioParagraphs.map((paragraph, i) => (
+              <p key={i} className="text-[var(--foreground)] leading-relaxed">
+                {paragraph}
+              </p>
+            ))}
           </div>
         </AnimatedItem>
         <AnimatedItem>
