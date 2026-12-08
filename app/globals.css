@@ -132,8 +132,7 @@ body {
   .hero-photo-in,
   .hero-track-in,
   .hero-line-grow,
-  .hero-pop,
-  .animate-cursor-blink {
+  .hero-pop {
     animation: none !important;
   }
 }
