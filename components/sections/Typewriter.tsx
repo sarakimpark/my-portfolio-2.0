@@ -17,8 +17,8 @@ export function Typewriter() {
   const [isDeleting, setIsDeleting] = useState(false);
 
   useEffect(() => {
-    // With reduced motion, CSS shows the first phrase statically instead.
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    // Runs even with "Reduce Motion" on (common on iPhones): swapping text
+    // isn't movement, and skipping it left the phrase looking frozen.
     const timeout = setTimeout(() => setStarted(true), START_DELAY_MS);
     return () => clearTimeout(timeout);
   }, []);
@@ -54,13 +54,12 @@ export function Typewriter() {
 
   return (
     <p
-      className="hero-fade-up m-0 flex min-h-[1.5em] items-center text-[11px] font-semibold uppercase tracking-[0.4em] text-[var(--foreground)]"
+      className="hero-fade-up m-0 flex min-h-[1.5em] items-center text-[11px] max-sm:justify-center font-semibold uppercase tracking-[0.4em] text-[var(--foreground)]"
       style={{ animationDelay: "0.45s" }}
     >
       {/* Screen readers hear the full list once, not every keystroke */}
       <span className="sr-only">{PHRASES.join(", ")}</span>
-      <span aria-hidden className="motion-reduce:hidden">{displayText}</span>
-      <span aria-hidden className="hidden motion-reduce:inline">{PHRASES[0]}</span>
+      <span aria-hidden>{displayText}</span>
       <span
         aria-hidden
         className="animate-cursor-blink ml-1 inline-block h-[1.3em] w-px bg-[var(--accent)]"

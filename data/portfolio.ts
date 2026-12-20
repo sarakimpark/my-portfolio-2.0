@@ -24,10 +24,12 @@ export const siteConfig = {
 export const about = {
   location: "Los Angeles, CA",
   email: "sara.kimpark1@gmail.com",
-  bioParagraph1:
-    "Hi! I'm Sara, a full stack software engineer who loves building the path from an idea to something real, finding the best way there, and helping people along the way. It started on the pre-med track in organic chemistry, where I was drawn to the pathways that turn simple reactants into a product. Teaching high school math was more of the same: there are many ways to solve a problem, and I loved helping students find the best one. When my classroom moved online during the pandemic, I started building online curriculum and interactive tools for my students, and realized coding brought everything I loved together: the creative freedom to build something new, the challenge of finding the best solution, and the chance to make a real impact on people's everyday lives. When an engineering offer and a medical school acceptance arrived at the same time, I chose engineering.",
-  bioParagraph2:
-    "Today, I build user-centered applications that turn real-world problems into intuitive, engaging experiences, from checkout and payments at Chegg to a student management platform for a local learning center. When I'm not coding, you can find me creating bridal and fashion content, cooking, golfing, traveling, or exploring Los Angeles as a recent transplant.",
+  bioParagraphs: [
+    "Hi! I'm Sara, a software engineer who loves turning ideas into real products and finding creative ways to solve problems for the people using them.",
+    "My journey started on the pre-med track, in biochemistry, where I was drawn to the pathways that turn simple reactants into a final product. After college, I taught high school math and found the same thrill: there are many ways to solve a problem, and I loved helping students break down complex ones and find the best approach. When my classroom moved online during the COVID-19 pandemic, I started building online curriculum and interactive tools for my students and realized coding brought together everything I loved: creativity, problem-solving, and work that makes a tangible difference. When an engineering offer and a medical school acceptance arrived at the same time, I chose engineering.",
+    "At Chegg, I worked on the Commerce Web team, where I rebuilt checkout around a new payments platform and helped bring Google Pay to users. I also launched localized pricing for South Korean users and built VPN-based region detection to keep that pricing from being bypassed. My favorite part was seeing that work show up both as a smoother checkout for users and as real revenue for the business. Today, I'm applying what I've learned to build a student management platform for a local learning center, bringing me back to the education space where my coding journey began.",
+    "I'm also a content creator, which has sharpened my sense of how people respond to what they see on a screen. That carries into how I build software: I care not just about how something works, but how it looks, feels, and resonates with the people using it. Outside of work, you'll find me cooking, golfing, traveling, or exploring Los Angeles as a recent transplant.",
+  ],
   skills: [
     "Javascript",
     "React",

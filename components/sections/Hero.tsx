@@ -20,7 +20,7 @@ export function Hero() {
         <div className="flex flex-wrap items-center justify-center gap-x-16 gap-y-10">
           <HeroProfileImage />
 
-          <div className="flex min-w-0 flex-[0_1_auto] flex-col gap-5">
+          <div className="flex min-w-0 flex-[0_1_auto] flex-col gap-5 max-sm:w-full max-sm:items-center max-sm:text-center">
             <h1 className="hero-track-in m-0 font-display text-[clamp(32px,4vw,52px)] font-normal lowercase leading-[1.1] tracking-[0.18em]">
               {siteConfig.name}
             </h1>
@@ -28,11 +28,11 @@ export function Hero() {
             <Typewriter />
 
             <dl
-              className="hero-fade-up mt-1.5 flex flex-wrap gap-x-10 gap-y-4"
+              className="hero-fade-up mt-1.5 flex flex-wrap gap-x-10 gap-y-4 max-sm:justify-center"
               style={{ animationDelay: "0.55s" }}
             >
               {siteConfig.heroFacts.map((fact) => (
-                <div key={fact.label} className="flex flex-col gap-1.5">
+                <div key={fact.label} className="flex flex-col gap-1.5 max-sm:items-center">
                   <dt className="text-[9px] font-semibold uppercase tracking-[0.3em] text-[var(--muted-foreground)]">
                     {fact.label}
                   </dt>
@@ -47,7 +47,7 @@ export function Hero() {
             </dl>
 
             <div
-              className="hero-fade-up flex flex-col gap-3"
+              className="hero-fade-up flex flex-col gap-3 max-sm:items-center"
               style={{ animationDelay: "0.65s" }}
             >
               <p className="m-0 text-[13px] font-semibold tracking-[0.05em] text-[var(--muted-foreground)]">
@@ -55,7 +55,7 @@ export function Hero() {
               </p>
               <a
                 href={`mailto:${siteConfig.email}`}
-                className="inline-flex items-center gap-2.5 self-start text-[13px] font-semibold tracking-[0.05em] transition hover:opacity-60"
+                className="inline-flex items-center gap-2.5 self-start text-[13px] max-sm:self-center font-semibold tracking-[0.05em] transition hover:opacity-60"
               >
                 <svg
                   aria-hidden
